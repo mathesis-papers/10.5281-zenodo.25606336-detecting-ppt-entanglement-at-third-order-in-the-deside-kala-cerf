@@ -5,13 +5,15 @@
 Deside, Kala and Cerf (arXiv:2611.17021v1, Sec. VI, p. 11) leave open “whether, in certain situations, higher-order realignment criteria may outperform the PPT criterion.” We answer yes at third order by adding one local level on each side. For a state with positive partial transpose (PPT) on two equal finite-dimensional factors, a mixture with the product state on the new levels violates (D17) for some weight exactly when the original realignment trace norm exceeds one. We determine the sharp range of weights guaranteed by that norm alone. A rational example in local dimension four satisfies both (29) and (D18). An explicit lower bound on the trace norm for P. Horodecki’s two-qutrit family gives a violation of (D17) in local dimension three, the minimum for equal factors.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25606337](https://doi.org/10.5281/zenodo.25606337)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25606336](https://doi.org/10.5281/zenodo.25606336)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [deside-kala-cerf-2026-ppt-third-moment](https://mathesis-omega-research.apps.chrono-ai.fun/papers/deside-kala-cerf-2026-ppt-third-moment?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Detecting PPT entanglement at third order in the Deside–Kala–Cerf realignment hierarchy. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/deside-kala-cerf-2026-ppt-third-moment?version=1
+Haobo Ma, Wenlin Zhang (2026). Detecting PPT entanglement at third order in the Deside–Kala–Cerf realignment hierarchy. Mathesis, version 1. https://doi.org/10.5281/zenodo.25606337
 
 ## Statement progress
 
