@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75583,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "61b88bfe69df034635d023953d81ecdf35dafc3395edf5cbca38bff4988c372a",
+      "sha256": "61b88bfe69df034635d023953d81ecdf35dafc3395edf5cbca38bff4988c372a"
+    },
+    "source": {
+      "bytes": 10732,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "a3d2395344a5ff97ad74119d61ab0fcc019ad4e1b0aa7f38a379c2eb42647683",
+      "sha256": "a3d2395344a5ff97ad74119d61ab0fcc019ad4e1b0aa7f38a379c2eb42647683"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Deside, Kala and Cerf (arXiv:2611.17021v1, Sec. VI, p. 11) leave open “whether, in certain situations, higher-order realignment criteria may outperform the PPT criterion.” We answer yes at third order by adding one local level on each side. For a state with positive partial transpose (PPT) on two equal finite-dimensional factors, a mixture with the product state on the new levels violates (D17) for some weight exactly when the original realignment trace norm exceeds one. We determine the sharp range of weights guaranteed by that norm alone. A rational example in local dimension four satisfies both (29) and (D18). An explicit lower bound on the trace norm for P. Horodecki’s two-qutrit family gives a violation of (D17) in local dimension three, the minimum for equal factors.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "117b6475edd4a52d361ce38a587d1fcf21365c57",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/117b6475edd4a52d361ce38a587d1fcf21365c57/D5/S3/Quantum/Entanglement/Witness/DesidePPTThirdMoment.lean#L277"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75583,
+      "sha256": "61b88bfe69df034635d023953d81ecdf35dafc3395edf5cbca38bff4988c372a",
+      "url": "/api/v1/collected-papers/deside-kala-cerf-2026-ppt-third-moment/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T16:24:25.407061054Z",
+    "record": "deside-kala-cerf-2026-ppt-third-moment",
+    "repository_name": "10.5281-zenodo.25606336-detecting-ppt-entanglement-at-third-order-in-the-deside-kala-cerf",
+    "source": {
+      "bytes": 10732,
+      "sha256": "a3d2395344a5ff97ad74119d61ab0fcc019ad4e1b0aa7f38a379c2eb42647683",
+      "url": "/api/v1/collected-papers/deside-kala-cerf-2026-ppt-third-moment/files/source?version=1"
+    },
+    "title": "Detecting PPT entanglement at third order in the Deside–Kala–Cerf realignment hierarchy",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T16:24:25.407061054Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "deside-kala-cerf-2026-ppt-third-moment"
+  }
+}

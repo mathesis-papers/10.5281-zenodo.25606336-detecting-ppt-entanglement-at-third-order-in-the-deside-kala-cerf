@@ -1,0 +1,22 @@
+[
+  {
+    "path": "note.tex",
+    "bytes": 15745,
+    "sha256": "6ccdf82f79625386cf2a4b44537ebe6a2d44cfb7dd4d5a2a98ea250ca2140d73"
+  },
+  {
+    "path": "metadata.json",
+    "bytes": 2158,
+    "sha256": "cbd7924f1a8d13979c7e9c5367a5144e311bc81a768435c9d01922b24bf9458f"
+  },
+  {
+    "path": "README.txt",
+    "bytes": 1274,
+    "sha256": "592f591a5503b1704ba54641a70bfe81b983a216220f22e0e1e4b7da182d8537"
+  },
+  {
+    "path": "verify.py",
+    "bytes": 4241,
+    "sha256": "ab80319f6aa7dd3239841f48eea3a81f7a5965a219142bec46a9573922c0f209"
+  }
+]

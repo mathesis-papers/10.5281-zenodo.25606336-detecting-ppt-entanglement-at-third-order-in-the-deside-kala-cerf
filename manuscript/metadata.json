@@ -1,0 +1,23 @@
+{
+  "id": "deside-kala-cerf-2026-ppt-third-moment",
+  "revision": 1,
+  "problem_ids": [
+    "deside-kala-cerf-2026-ppt-third-moment"
+  ],
+  "topic": "Third-order realignment detection of positive-partial-transpose entanglement",
+  "title": "Detecting PPT entanglement at third order in the Deside–Kala–Cerf realignment hierarchy",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Deside, Kala and Cerf (arXiv:2611.17021v1, Sec. VI, p. 11) leave open “whether, in certain situations, higher-order realignment criteria may outperform the PPT criterion.” We answer yes at third order by adding one local level on each side. For a state with positive partial transpose (PPT) on two equal finite-dimensional factors, a mixture with the product state on the new levels violates (D17) for some weight exactly when the original realignment trace norm exceeds one. We determine the sharp range of weights guaranteed by that norm alone. A rational example in local dimension four satisfies both (29) and (D18). An explicit lower bound on the trace norm for P. Horodecki’s two-qutrit family gives a violation of (D17) in local dimension three, the minimum for equal factors.",
+  "summary": "For a PPT state on two equal finite-dimensional factors with realignment trace norm s > 1, add one orthogonal level to each factor and mix with the product state on those levels. An original-state weight 0 < t ≤ 1 guarantees violation of (D17) uniformly over all such states of norm s exactly when (1−t)²(1−t+3st) ≥ 1. The example in local dimension four uses Rudolph’s norm formula. For P. Horodecki’s two-qutrit family, Chen and Wu reported trace-norm detection. A quantitative bound gives third-order detection for 0 < a ≤ 10⁻⁴.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/117b6475edd4a52d361ce38a587d1fcf21365c57/D5/S3/Quantum/Entanglement/Witness/DesidePPTThirdMoment.lean#L277"
+}

@@ -1,0 +1,323 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Detecting PPT entanglement at third order in the Deside--Kala--Cerf realignment hierarchy},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Deside--Kala--Cerf (D17); CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Detecting PPT entanglement at third order in the Deside--Kala--Cerf realignment hierarchy}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\tr}{\operatorname{tr}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Deside, Kala and Cerf (arXiv:2611.17021v1, Sec.~VI, p.~11) leave open
+``whether, in certain situations, higher-order realignment criteria may
+outperform the PPT criterion.'' We answer yes at third order by adding
+one local level on each side. For a state with positive partial transpose
+(PPT) on two equal finite-dimensional factors, a mixture with the product
+state on the new levels violates (D17) for some weight exactly when the
+original realignment trace norm exceeds one. We determine the sharp range
+of weights guaranteed by that norm alone. A rational example in local
+dimension four satisfies both (29) and (D18). An explicit lower bound
+on the trace norm for P.~Horodecki's two-qutrit family gives a violation of
+(D17) in local dimension three, the minimum for equal factors.
+\end{abstract}
+
+\section{From the trace norm to the third moment}
+A density matrix is a positive semidefinite matrix of trace one.
+It is PPT if transposing the second factor in the product basis leaves it
+positive semidefinite. Deside, Kala and Cerf \cite[Sec.~VI, p.~11]{source}
+write that ``it remains unknown whether, in certain situations, higher-order
+realignment criteria may outperform the PPT criterion.'' John Martin's proof
+in \cite[App.~F, p.~19]{source} rules out such detection by (29). At order three we
+can use a product state on an extra level to make the realignment trace
+norm of the original state appear in the linear term of the test.
+For a PPT input on equal finite-dimensional factors with realignment
+trace norm above one, a sufficiently small positive weight then gives a violation.
+
+For a state $X$ on two equal finite-dimensional factors write
+$R(X)_{ik,jl}=X_{ij,kl}$ in the product basis
+\cite[Eq.~(4)]{source}. For $k=1,2,3$ the singular moment $r_k(X)$
+is the sum of the $k$th powers of the
+singular values of $R(X)$ and the weak moment is $w_k(X)=\tr(R(X)^k)$
+\cite[App.~A, (A1)--(A6)]{source}.
+The weak moments are real by \cite[(A11)--(A12)]{source}.
+The computable cross-norm or realignment criterion
+\cite[Prop.~19]{rudolph}, \cite[Theorem, pp.~3--4]{chen} gives $r_1\le1$
+for separable states. The third-order test \cite[App.~D, p.~15, (D17)]{source}
+requires separable states to satisfy
+\begin{equation}\label{test}
+ F_3=3r_1r_2-2r_3+|w_1^3-3w_1w_2+2w_3|\le1.
+\end{equation}
+
+\begin{theorem}\label{main}
+Let $\sigma$ be a density matrix with positive partial transpose (PPT)
+on $\mathbb C^d\otimes\mathbb C^d$, $d\ge1$. Write $s=\|R(\sigma)\|_1$
+for the trace norm of its realignment $R(\sigma)_{ik,jl}=\sigma_{ij,kl}$.
+Adjoin one unit vector $\ket0$ orthogonal to each local space. Then
+$\rho_t=(1-t)\ket{00}\bra{00}+t\sigma$ is PPT for $0\le t\le1$.
+Some $\rho_t$ violates the third-order inequality \eqref{test} if and
+only if $s>1$.
+
+For fixed attainable $s>1$ and $0<t\le1$, the violation holds for every such $\sigma$
+of realignment trace norm $s$, allowing $d$ to vary, if and only if
+\[
+ L_s(t):=(1-t)^2(1-t+3st)\ge1.
+\]
+In particular, every $0<t\le\delta/(1+2\delta)$ works for $\delta=s-1>0$.
+\end{theorem}
+
+\begin{proof}
+The two summands occupy orthogonal product subspaces preserved by
+partial transpose, so $\rho_t$ is PPT. Realignment gives the direct sum
+of $a=1-t$, $tR(\sigma)$ and a zero block on pairs involving exactly one
+new level. Thus $r_k(\rho_t)=a^k+t^k r_k(\sigma)$, and the same identity
+holds for $w_k$. By \cite[Eq.~(D16)]{source}, $F_3(X)\le r_1(X)^3$ for
+every state $X$. If $s\le1$, then $r_1(\rho_t)=a+ts\le1$.
+
+Suppose $s>1$. Put $b=r_2(\sigma)$ and $c=r_3(\sigma)$. Discarding the
+absolute value in \eqref{test} gives, for $t>0$,
+\[
+ F_3(\rho_t)\ge L_s(t)+3at^2b+t^3(3sb-2c)>L_s(t).
+\]
+Indeed $sb\ge c>0$ by expanding the product of singular power sums.
+This strict inequality includes the endpoint $L_s(t)=1$. The expansion
+\[
+ L_s(t)-1=t\big[3\delta-3(1+2\delta)t+(2+3\delta)t^2\big]
+\]
+gives the stated simpler interval. The bracket is positive at zero and
+negative at one, so its unique root in $(0,1)$ is the sharp upper endpoint
+once we prove necessity.
+
+To see why the discarded terms can be arbitrarily small, take $2m$
+coordinate blocks of size $d$ in each factor. For $j=1,\ldots,m$ put a
+copy of $\sigma$ on block $j$ of the first factor and block $m+j$ of
+the second. Their equal mixture $\sigma_m$ is PPT since its partial
+transpose is a direct sum of $m$ copies of the partial transpose of
+$\sigma/m$ and a zero block.
+The nonzero entries of $R(\sigma_m)$ lie in $m$ disjoint copies of
+$R(\sigma)/m$, with row pairs in block $j$ and column pairs in block
+$m+j$. These copies share neither rows nor columns, so
+$r_k(\sigma_m)=m^{1-k}r_k(\sigma)$. Thus the realignment trace norm stays $s$.
+The row and column index sets are disjoint from each other, hence
+$R(\sigma_m)$ has zero diagonal and square zero.
+
+After adjoining the product level to $\sigma_m$, the weak moments are
+therefore $a^k$. The absolute value in \eqref{test} vanishes, and the
+test value is
+\[
+ L_s(t)+3at^2b/m+t^3(3sb/m-2c/m^2)\longrightarrow L_s(t).
+\]
+If $L_s(t)<1$, a finite $m$ thus gives a state of the same norm for
+which this weight fails.
+\end{proof}
+
+\section{A rational example}
+Let $E=\{(1,2),(2,3),(3,1)\}$ and $v=\ket{11}+\ket{22}+\ket{33}$.
+On levels $0,1,2,3$ define $\rho=N/210$, where
+\begin{equation}\label{eq:witness}
+N=189\ket{00}\bra{00}+2vv^*+
+  \sum_{(i,j)\in E}\bigl(4\ket{ij}\bra{ij}+\ket{ji}\bra{ji}\bigr).
+\end{equation}
+The restriction of $N$ to levels $1,2,3$ on each side has trace $21$.
+Dividing that block by $21$ gives the Horodecki state $\sigma_4$
+\cite[p.~2, (2) and (4)]{horodecki}.
+
+\begin{corollary}\label{example}
+Let $\rho$ be the mixture of the cyclic Horodecki state $\sigma_4$ on
+levels $1,2,3$ with weight $1/10$ and $\ket{00}\bra{00}$ with weight
+$9/10$, as in~\eqref{eq:witness}. Then $\rho$ is a PPT state on
+$\mathbb C^4\otimes\mathbb C^4$ with
+\[
+ F_3(\rho)=\frac{4496987+107410\sqrt7}{4630500}>1.
+\]
+For this state, the second-order test (29) and the relaxed third-order
+test (D18) of \cite[pp.~4 and 15]{source} give, respectively,
+\[
+ r_2+|w_2-w_1^2|=\frac{1191}{1225},\qquad
+ (3w_1-2)r_2+|w_1^3-3w_1w_2+2w_3|=\frac{245017}{308700}.
+\]
+\end{corollary}
+
+\begin{proof}
+All terms in $N$ are positive semidefinite and
+$\tr N=189+2\cdot3+3(4+1)=210$. Partial transpose fixes the diagonal and
+sends $\ket{ii}\bra{jj}$ to $\ket{ij}\bra{ji}$. Thus $N^\Gamma$ is the
+direct sum of the block $189$ on $\ket{00}$, three blocks $2$ on $\ket{ii}$
+for $i\in\{1,2,3\}$, three blocks
+$\left(\begin{smallmatrix}4&2\\2&1\end{smallmatrix}\right)$ on the
+ordered pairs $(\ket{ij},\ket{ji})$ with $(i,j)\in E$, and a zero block.
+Each two-by-two block is the outer product of $(2,1)^\mathsf{T}$ with
+itself. This proves the PPT assertion.
+
+Rudolph \cite[Sec.~III.F, (25)--(26)]{rudolph} computed
+$r_1(\sigma_4)=(19+2\sqrt7)/21$. Thus
+$\delta=2(\sqrt7-1)/21>1/8$, so Theorem~\ref{main} gives a violation
+at $t=1/10$. We spell out the spectrum to evaluate all three tests. See also
+Zhang, Ali and Ma \cite[(13)--(14)]{zam} for the circulant calculation.
+
+Under realignment, $\ket{ij}\bra{kl}$ becomes $\ket{ik}\bra{jl}$.
+Consequently $R(N)$ has scalar blocks $189$ on $00$, six copies of $2$
+on the unequal pairs with both indices nonzero, and six zeros on pairs
+with exactly one zero index. On the remaining indices $11,22,33$ the
+block is $C=2I+4P+P^\mathsf{T}$, where $P$ has ones at the positions in
+$E$ and zeros elsewhere. Since $P^3=I$, $P^\mathsf{T}=P^2$, and
+$I+P+P^2=J$ (the all-ones matrix), multiplication gives
+$CC^\mathsf{T}=7I+14J$. The vector $(1,1,1)^\mathsf{T}$ and its
+orthogonal complement give eigenvalues $49,7,7$. The singular values of
+$R(N)$ are thus $189,7,\sqrt7,\sqrt7$, six copies of $2$, and six zeros.
+
+For the weak moments, $C,C^2,C^3$ have traces $6,36,363$. These follow
+by reducing powers of $P$ modulo three and taking three times the
+coefficient of $I$.
+The scalar blocks and the factors $210^{-k}$ give
+\[
+\begin{aligned}
+(r_1,r_2,r_3)&=\left(\frac{104+\sqrt7}{105},\,\frac{2984}{3675},\,
+              \frac{337583}{463050}+\frac{\sqrt7}{661500}\right),\\
+(w_1,w_2,w_3)&=\left(\frac{69}{70},\,\frac{11927}{14700},\,
+              \frac{56264}{77175}\right).
+\end{aligned}
+\]
+Substitution gives $w_1^3-3w_1w_2+2w_3=25517/1543500>0$ and all three values.
+Since $\sqrt7>5/2$, the numerator of the displayed fraction for $F_3(\rho)$ exceeds
+$4496987+107410\cdot(5/2)=4765512>4630500$.
+\end{proof}
+
+\section{The least equal local dimension}
+A different Horodecki state gives a violation directly on two qutrits.
+
+\begin{proposition}\label{qutrit}
+On $\mathbb C^3\otimes\mathbb C^3$ let $0<a\le10^{-4}$,
+$b=(1+a)/2$, $c=\sqrt{1-a^2}/2$, and $v=\sum_{i=1}^3\ket{ii}$.
+Write $P_{ij}=\ket{ij}\bra{ij}$. The state of P.~Horodecki
+\cite[p.~7, matrix after (14)]{ph},
+\[
+ H_a=\frac{a vv^*+a\sum_{i\ne j}P_{ij}
+ +(b-a)(P_{31}+P_{33})+c(\ket{31}\bra{33}+\ket{33}\bra{31})}{1+8a},
+\]
+is PPT, has realignment trace norm $\|R(H_a)\|_1>1+0.04a$ and
+violates the third-order realignment inequality \eqref{test}.
+Three is the smallest equal local dimension allowing such a violation.
+\end{proposition}
+
+\begin{proof}
+Write $B=(1+8a)H_a$. Its trace is $1+8a$. Combine $aP_{31}$
+from the sum with the last two terms to form a positive block
+$\left(\begin{smallmatrix}b&c\\c&b-a\end{smallmatrix}\right)$
+of determinant zero. For the partial transpose, $a vv^*$ becomes
+$a$ times the swap. Combine its $aP_{33}$ with the same last two terms
+to form the block with reversed diagonal. The rest consists of two
+positive diagonal entries and the positive blocks
+$a\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$ on each
+pair $ij,ji$ with $i<j$.
+
+Chen and Wu \cite[Example~2, p.~7, (11) and Fig.~1]{chen} already
+reported $\|R(H_a)\|_1>1$ for $0<a<1$ (their $p=1$).
+For $0<a\le10^{-4}$ we strengthen this to
+$\|R(H_a)\|_1>1+0.04a$ to deduce the violation of (D17). We work first with $R(B)$. Its off-diagonal rows
+$ij$ ($i\ne j$) are $a$ times the corresponding coordinate rows.
+Rows $11,22$ each equal $a(e_{11}+e_{22}+e_{33})$, where $e_{ij}$
+denotes a coordinate row. Row $33$ is
+$y=b(e_{11}+e_{33})+ae_{22}+c(e_{13}+e_{31})$.
+Five singular values therefore equal $a$, from the off-diagonal subspace
+orthogonal to $z=(e_{13}+e_{31})/\sqrt2$.
+The remaining nonzero rows after an orthogonal change of row basis are
+$a x$, $a z$, $y$, with $x=\sqrt2(e_{11}+e_{22}+e_{33})$.
+
+Let $u=(e_{11}+e_{33}+e_{13}+e_{31})/2$ and project $x,z$ onto $u^\perp$.
+The projected rows have Gram matrix
+$\left(\begin{smallmatrix}4&-1\\-1&1/2\end{smallmatrix}\right)$.
+Their two singular values sum to $\sqrt{13/2}$ since the square of
+the sum is the trace plus twice the square root of the determinant.
+Keeping just the projected first two rows and the projection of $y$
+onto $u$ cannot increase the trace norm. Indeed this block diagonal
+part averages the matrix with its reflection changing the sign of the
+last row and the $u$ column simultaneously. Thus
+\[
+ \|R(B)\|_1\ge 5a+a\sqrt{13/2}+b+c
+ \ge 1+(5.5+\sqrt{13/2})a-a^2/2.
+\]
+Since $\sqrt{13/2}>2.549$, we get
+$r_1(H_a)-1>(0.049a-a^2/2)/(1+8a)>0.04a$.
+
+Put $h=\sqrt{r_2(H_a)}$. Realignment preserves the Frobenius norm,
+so $h\le1$ by positivity and unit trace. The row $y$ gives
+$h\ge(b+c)/(1+8a)\ge1-8a$. Using $r_3\le h^3$ gives
+\[
+ F_3(H_a)\ge 3r_1h^2-2h^3
+ > 1-(1-h)^2(1+2h)+0.12ah^2
+ \ge 1-192a^2+0.12a(1-8a)^2>1
+\]
+since $192a\le0.0192$ and $(1-8a)^2>0.99$.
+In dimension two PPT implies separability \cite[Theorem~3]{hhh},
+and in dimension one every state is separable. Both cases obey (D17) by separability.
+\end{proof}
+
+\paragraph{Scope.}
+The state of Corollary~\ref{example} is entangled by (D17). Its partial transpose is itself
+a density matrix, so its moments obey every necessary inequality for
+moments of a positive trace-one matrix. This gives a finite-dimensional
+separation relevant to \cite[Sec.~VI, p.~11]{source}. The test uses the
+odd singular moments $r_1,r_3$, which lie outside the measurement scheme
+of \cite[App.~E]{source}. Whether the relaxation (D18) can detect other
+PPT states and how detection changes with increasing order are separate
+questions.
+
+\paragraph{Verification.}
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/117b6475edd4a52d361ce38a587d1fcf21365c57/D5/S3/Quantum/Entanglement/Witness/DesidePPTThirdMoment.lean\#L277}{\texttt{DesidePPTThirdMoment.result}}
+proves that (D17) does not hold on all PPT density matrices in positive,
+equal finite local dimensions, using the dimension-four state above.
+Theorem~\ref{main}, Proposition~\ref{qutrit} and the exact comparisons in Corollary~\ref{example}
+have written proofs above. The accompanying \texttt{verify.py} checks the
+two positivity factorizations, the realignment spectrum and the three test
+values for the single rational example by exact arithmetic.
+
+\begin{thebibliography}{9}
+\bibitem{source} S. Deside, V. Kala, and N. J. Cerf,
+\emph{Entanglement detection from moments of the realigned state:
+application to continuous-variable quantum systems},
+\href{https://arxiv.org/abs/2611.17021v1}{arXiv:2611.17021v1} (2026).
+\bibitem{rudolph} O. Rudolph,
+\emph{Further results on the cross norm criterion for separability},
+\href{https://arxiv.org/abs/quant-ph/0202121v1}{arXiv:quant-ph/0202121v1} (2002).
+\bibitem{chen} K. Chen and L.-A. Wu,
+\emph{A matrix realignment method for recognizing entanglement},
+\href{https://arxiv.org/abs/quant-ph/0205017v5}{arXiv:quant-ph/0205017v5} (2003).
+\bibitem{horodecki} P. Horodecki, M. Horodecki, and R. Horodecki,
+\emph{Bound entanglement can be activated},
+\href{https://arxiv.org/abs/quant-ph/9806058v1}{arXiv:quant-ph/9806058v1} (1998).
+\bibitem{zam} W. Zhang, M. Ali, and H. Ma,
+\emph{Time-invariant negativity and persistent bound entanglement in a cyclic two-qutrit family},
+\href{https://arxiv.org/abs/2611.04568v1}{arXiv:2611.04568v1} (2026).
+\bibitem{ph} P. Horodecki,
+\emph{Separability criterion and inseparable mixed states with positive partial transposition},
+\href{https://arxiv.org/abs/quant-ph/9703004v2}{arXiv:quant-ph/9703004v2} (1997).
+\bibitem{hhh} M. Horodecki, P. Horodecki, and R. Horodecki,
+\emph{Separability of mixed states: necessary and sufficient conditions},
+\href{https://arxiv.org/abs/quant-ph/9605038v2}{arXiv:quant-ph/9605038v2} (1996).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
